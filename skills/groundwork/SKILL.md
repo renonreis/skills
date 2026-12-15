@@ -41,7 +41,7 @@ consistent.
 ## The canvas
 
 Phases 3 and 4 and every proposal are drawn on a canvas: one file (or folder) for the project, with
-pages numbered in order: `01 · Concepts`, `02 · Script`, `03 · Storyboard — <scene>`, and then one
+pages numbered in order: `01 · Moodboard`, `02 · Script`, `03 · Storyboard — <scene>`, and then one
 page per question (`07 · Contact — Three ways`). What was rejected stays below, as "History"; don't
 delete it. These rules hold whatever the tool.
 
@@ -127,19 +127,63 @@ treatment. Before drawing, write a mini brief for each (palette with hex, font p
 the idea of motion in one sentence) and give each a name.
 
 Draw each one as **the full first screen, at real size** (e.g. 1440×900) and **with the real
-content** from the brief, not lorem ipsum or sample cards, on the `01 · Concepts` page of the
-canvas. Look at a screenshot of each before showing it.
+content** from the brief, not lorem ipsum or sample cards, on the `01 · Moodboard` page of the
+canvas, the three side by side.
 
-Recommend one. Record in `docs/decisions.md` the chosen one and why the others lost.
+Below each first screen, draw its **spec board**, so the user compares systems and not only
+pictures:
+
+- **Palette**: swatches with hex and the role of each color.
+- **Typography**: the font pair set in real text, with the scale.
+- **Navigation**: how the person moves around, in the terms of the metaphor.
+- **Motion**: the idea in one sentence, plus what moves and what stays still.
+
+Look at a screenshot of each concept before showing it. Recommend one and hand the page over (see
+"Handing over a round"). After the choice, record in `docs/decisions.md` the chosen one and why the
+others lost.
 
 ## Phase 4 · Script and storyboard
 
-The script lists the scenes or screens in order, with the role of each. The storyboard draws the
-key moments of each scene in numbered frames (F1, F2...), and each frame says:
+**The script comes first**, on the `02 · Script` page, for the chosen concept only. It lists the
+scenes or screens in order, and each one has:
 
-- what happens;
-- the motion (what moves, for how long, with which curve);
-- the version without animation (reduced motion, no JavaScript).
+- its goal: what the person understands or does there;
+- the drafted copy, written from the brief's real material and in its voice, not a description of
+  what the copy will be;
+- visual and motion notes.
+
+Say which scene is the main one, the one that carries the metaphor, and how the real content maps
+onto it. Close the page with the layers that apply to every scene (a special mode, shortcuts, sound)
+and what is left for later. Get the script approved before drawing the storyboard: fixing a sentence
+is cheaper than redrawing a frame.
+
+**The storyboard** starts with the main scene, usually in 4 to 6 numbered frames (F1, F2...), then
+covers the key moments of the others. If the concept has an alternate mode or state, draw the same
+screen before and after it.
+
+Each scene's page opens with a **reading board**, so the user understands the sequence before looking
+at any frame:
+
+- the scene's name and, in two or three sentences, how many frames there are, at what size, what
+  changes from one to the next and what is written below each;
+- a timeline with every frame placed where it happens, from start to end of what drives the scene
+  (scroll, time or the steps of a task), each with a short name. Mark what is fixed on screen and for
+  how long, and where the scene hands over to the next;
+- frames that don't belong to the sequence, such as an alternate mode, listed off the line with what
+  opens them.
+
+Each frame is the full screen at real size, with the real copy from the script. Directly below it, a
+**caption strip**, visually separate from the interface:
+
+- **Position**: the frame's number out of the total, its stretch of the timeline ("scroll 0 → 12%")
+  and where it is in the metaphor.
+- **What happens**: what enters, leaves and changes since the previous frame, and what is lit or
+  still hidden.
+- **Motion**: one line per element, with what moves, for how long and with which curve.
+- **Without animation**: what the person sees with reduced motion or no JavaScript.
+
+A static canvas doesn't run scroll, animation or keyboard shortcuts. Tell the user so when showing
+the storyboard, and leave judging the rhythm to phase 5.
 
 ## Phase 5 · Throwaway prototype
 
@@ -172,6 +216,22 @@ and through the same proposal ritual.
 - Accept combinations and treat the combination as a new option, drawn.
 - After the choice, record in `docs/decisions.md`: what was chosen, why, what was rejected.
 
+## Handing over a round
+
+Whenever you show canvas pages, the message that goes with them has:
+
+- **What is on each page**: one line per option or scene, with the idea and what to look at.
+- **What to check**: the copy is your draft, so ask the user to compare it with how they speak. List
+  every detail that didn't come from them (a promise, a place, a deadline) and every illustrative
+  value (scores, counters, sample quantities), quoting each one and saying where it is.
+- **What the canvas can't show**, when it matters for the choice, and what you can draw instead.
+- **The next step**, with the question the user has to answer.
+
+Keep the list of invented details as short as you can: use a real fact, or leave the piece out. When
+a layout only makes sense with a value you don't have, use a placeholder marked `[confirm]` on the
+canvas. Nothing marked `[confirm]` reaches the real code: the user confirms it, replaces it or it
+goes.
+
 ## Reading rejections
 
 When the user rejects something, find out what bothered them before iterating; if it isn't clear,
@@ -186,7 +246,7 @@ at the start and let the user choose the size.
 
 ## What not to do
 
-- Invent facts, numbers, clients or testimonials.
+- Invent facts, numbers, clients or testimonials, or show a placeholder without saying it is one.
 - Draw before the brief is approved.
 - Deliver a single direction, without alternatives.
 - Carry an identity from a previous project (metaphor, palette, fonts) into a new one: the method
