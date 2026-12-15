@@ -29,8 +29,8 @@ A skill não passa de uma fase pra outra sem você escolher.
 |---|---|---|
 | 1 · Sondagem | Entrevista em rodadas curtas: a história numa frase, fatos reais, quem usa, repertório, anti-referências, princípios, voz e restrições. | `docs/groundwork/brief.md` |
 | 2 · Metáfora | De 3 a 5 metáforas, cada uma com a tabela que liga o produto à metáfora, e uma recomendada. | `docs/groundwork/metaphors.md` |
-| 3 · Conceitos | Três conceitos bem diferentes, cada um com a primeira tela inteira, no tamanho real e com o conteúdo de verdade. | Página `01 · Concepts` no canvas |
-| 4 · Storyboard | Quadros dos momentos-chave, com o movimento e a versão sem animação. | Páginas de roteiro e storyboard |
+| 3 · Conceitos | Três conceitos bem diferentes, cada um com a primeira tela inteira, no tamanho real e com o conteúdo de verdade, e uma prancha de specs embaixo: paleta, tipografia, navegação e movimento. | Página `01 · Moodboard` no canvas |
+| 4 · Roteiro e storyboard | Primeiro o roteiro: cada cena com objetivo, texto rascunhado e notas de visual e movimento. Depois que você aprova, o storyboard: uma prancha de leitura com a linha do tempo da cena e os quadros em tela cheia, cada um com uma legenda que diz o que acontece, o movimento e a versão sem animação. | Páginas de roteiro e storyboard |
 | 5 · Protótipo | HTML num arquivo só, sem dependências, pra iterar barato e sentir o ritmo. | `prototypes/` |
 | 6 · Regras e código | As regras de ofício viram texto e, onde der, teste. Só então entra a stack real. | `docs/decisions.md` |
 
@@ -47,7 +47,9 @@ Pra projeto pequeno, as fases 1 a 3 já entregam a maior parte da identidade.
   ritmo de repouso do próprio produto. Fica tudo na seção "Rejections" do `docs/decisions.md`.
 - **Skills de design são revisão, não direção.** Direções geradas por skills de design a partir de
   um brief neutro tendem a sair genéricas; a direção feita na conversa, com todo o contexto, ganha.
-- **Nada inventado.** Número, cliente ou depoimento sem confirmação fica fora.
+- **Nada inventado.** Número, cliente ou depoimento sem confirmação fica fora. Se um layout
+  precisar de um valor provisório, ele vai marcado com `[confirm]` e listado quando o agente mostrar
+  a página.
 - **O método viaja, a estética não.** Uma identidade feita pra um projeto não é reaproveitada em
   outro.
 

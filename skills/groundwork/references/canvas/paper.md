@@ -14,9 +14,16 @@
 ## Pages and frames
 
 - One Paper file per project. Create one page per canvas page (`create_page`), named exactly as the
-  skill numbers them (`01 · Concepts`, `07 · Contact — Three ways`).
+  skill numbers them (`01 · Moodboard`, `07 · Contact — Three ways`).
 - One artboard per option, at real size (e.g. 1440×900), side by side, named with letter and name
   (`A · The shaft`). Put the question in the page name.
+- On `01 · Moodboard`, the spec board is a second artboard directly below its concept, with the same
+  width, named `A · The shaft — Specs`.
+- On `02 · Script`, use one artboard per scene, in order, and a last one for the layers that apply to
+  every scene.
+- On storyboard pages, the first artboard is the reading board (`Storyboard · Reading`), as wide as
+  the frames. Then one artboard per frame, named with number and moment (`F1 · Entrance`), holding
+  the screen at real size and the caption strip below it: a 1440×900 screen makes a taller artboard.
 - Rejected options move below the current ones under a "History" label. Don't delete them.
 
 ## Drawing
@@ -28,6 +35,11 @@
 - Review with `get_screenshot` after every meaningful change, and before showing the user.
 - Call `finish_working_on_nodes` when done with a round.
 - Never show node IDs to the user.
+
+## What it doesn't show
+
+Paper is static: no scroll, animation or working shortcuts. Show motion as numbered frames, and an
+alternate mode as two artboards of the same screen (`duplicate_nodes`, then restyle the copy).
 
 ## Moving to code
 

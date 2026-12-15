@@ -9,6 +9,25 @@ announcing, the maintainer turns **Unreleased** into a dated section.
 
 ## Unreleased
 
+### groundwork
+
+#### Added
+
+- Phase 3: a spec board below each concept, with palette, typography, navigation and motion.
+- Phase 4: each storyboard page opens with a reading board (how to read it, and a timeline of the
+  frames), and each frame has a caption strip: position, what happens, motion, without animation.
+- "Handing over a round": what the agent says when it shows canvas pages, including every invented
+  detail and illustrative value the user has to confirm. Placeholders are marked `[confirm]`.
+
+#### Changed
+
+- The concepts page is now `01 · Moodboard` (`01-moodboard.html` on the HTML canvas). It was
+  `01 · Concepts`.
+- Phase 4: the script is drawn and approved before the storyboard, and each scene has a goal, drafted
+  copy and visual and motion notes. The storyboard starts with the main scene.
+- Canvas guides: where spec boards, script scenes and storyboard frames go, and how to show motion on
+  a static canvas.
+
 ## 2026-12-15
 
 ### groundwork

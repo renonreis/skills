@@ -11,7 +11,7 @@ the skill's pages:
 ```
 prototypes/canvas/
   index.html              # list of pages, newest last, each with its question and the choice made
-  01-concepts.html
+  01-moodboard.html
   02-script.html
   03-storyboard-<scene>.html
   07-contact-three-ways.html
@@ -28,6 +28,13 @@ prototypes/canvas/
 - To show options side by side, scale the frames down with CSS (`transform: scale(...)` with a
   matching wrapper size), and make each one open at full size on its own (an anchor or a
   `?frame=A` view). Never design at the scaled size.
+- On `01-moodboard.html`, the spec board sits directly below its concept, with the same width.
+- On `02-script.html`, the scenes go in order, one block each, and the layers that apply to every
+  scene close the page.
+- On storyboard pages, the reading board opens the page, and each point on its timeline links to its
+  frame. The caption strip sits below the frame's box, outside the real-size screen.
+- Keep the pages static, even though HTML could animate: motion goes in numbered frames here and runs
+  in the phase 5 prototype.
 - Rejected options move to a "History" section at the bottom of the page. Don't delete them.
 
 ## Reviewing
