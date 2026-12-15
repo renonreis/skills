@@ -1,0 +1,43 @@
+name: Validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+
+      - name: Check skills, translations and links
+        run: |
+          npm install --no-save --no-package-lock yaml@2
+          node scripts/validate.mjs
+
+      - name: Check the skills CLI discovers every skill
+        env:
+          DISABLE_TELEMETRY: "1"
+          DO_NOT_TRACK: "1"
+        run: |
+          out=$(npx -y skills add . --list 2>&1 | sed 's/\x1b\[[0-9;?]*[A-Za-z]//g')
+          echo "$out"
+          if grep -qE 'SKILLS_SKILL_SKIPPED|SKILLS_NO_VALID_SKILLS' <<<"$out"; then
+            echo "::error::the skills CLI skipped a skill or found none"
+            exit 1
+          fi
+          for dir in skills/*/; do
+            name=$(basename "$dir")
+            if ! grep -qE "^[│| ]+${name}[[:space:]]*$" <<<"$out"; then
+              echo "::error::the skills CLI did not list ${name}"
+              exit 1
+            fi
+          done

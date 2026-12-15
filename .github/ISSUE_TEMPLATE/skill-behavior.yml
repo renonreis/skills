@@ -1,0 +1,48 @@
+name: Skill behavior
+description: A skill did something unexpected, skipped a step, invented something or gave a generic result.
+labels: ["skill behavior"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. English or Portuguese are both fine. Leave out anything private about your project.
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      options:
+        - groundwork
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and model
+      placeholder: e.g. Claude Code with Claude Opus 5.5, Cursor, Codex
+    validations:
+      required: true
+  - type: input
+    id: canvas
+    attributes:
+      label: Design tool (canvas)
+      description: Which canvas the skill used, if it got that far.
+      placeholder: e.g. Paper, HTML, Figma
+  - type: textarea
+    id: asked
+    attributes:
+      label: What you asked
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What the agent did
+      description: The phase it was in, and screenshots or excerpts if they help.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+    validations:
+      required: true

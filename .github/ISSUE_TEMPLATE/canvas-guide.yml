@@ -1,0 +1,37 @@
+name: Design tool report
+description: You used a skill with a design tool that isn't validated yet (Figma, Penpot or another).
+labels: ["canvas"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports like this are how a tool becomes validated. Partial results and failures are just as useful.
+  - type: input
+    id: tool
+    attributes:
+      label: Design tool and its MCP server
+      placeholder: e.g. Figma with <MCP server name and version>
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and model
+    validations:
+      required: true
+  - type: checkboxes
+    id: phases
+    attributes:
+      label: Phases you ran on the canvas
+      options:
+        - label: 3 · Concepts
+        - label: 4 · Script and storyboard
+        - label: Proposal pages (favicon, share image, other questions)
+  - type: textarea
+    id: worked
+    attributes:
+      label: What worked
+  - type: textarea
+    id: broke
+    attributes:
+      label: What broke, and how you worked around it
